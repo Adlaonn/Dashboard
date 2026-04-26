@@ -1,0 +1,10 @@
+name: alzheimers-dashboard
+title:
+username: asdfghjklqwertyuiop
+account: asdfghjklqwertyuiop
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17190129
+bundleId: 11883979
+url: https://asdfghjklqwertyuiop.shinyapps.io/alzheimers-dashboard/
+version: 1
